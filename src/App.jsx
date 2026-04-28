@@ -1,7 +1,7 @@
 import "bootstrap/dist/css/bootstrap.min.css";
 import CustomNavbar from "./components/CustomNavbar";
 import MyFooter from "./components/MyFooter";
-import Main from "./components/Main";
+import MainContent from "./components/MainContent";
 
 function App() {
   return (
@@ -10,7 +10,7 @@ function App() {
         <CustomNavbar />
       </header>
       <main className="flex-grow-1">
-        <Main />
+        <MainContent />
       </main>
       <footer>
         <MyFooter />

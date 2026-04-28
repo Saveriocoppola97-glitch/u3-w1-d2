@@ -2,7 +2,7 @@ import Books from "../data/scifi.json";
 import { Container, Row, Col, Button } from "react-bootstrap";
 import Card from "react-bootstrap/Card";
 
-const Main = function () {
+const MainContent = function () {
   return (
     <Container>
       <Row className="g-3">
@@ -40,7 +40,6 @@ const Main = function () {
         {Books.slice(0, 32).map((book) => {
           return (
             <Col
-              className="my-4"
               sm={{ span: 8, offset: 2 }}
               md={{ span: 6, offset: 0 }}
               lg={{ span: 4, offset: 0 }}
@@ -69,4 +68,4 @@ const Main = function () {
     </Container>
   );
 };
-export default Main;
+export default MainContent;
