@@ -29,7 +29,7 @@ const MainContent = function () {
               opacity: 0.25,
             }}
           />
-          {/* -------------------FINE TITOLO CON UI MODERNA ---------------------------*/}
+
           <h1 className="fw-bold display-3 text-light mb-3 position-relative">
             Compra il tuo <span className="text-warning">E-Book</span>
           </h1>
@@ -37,6 +37,7 @@ const MainContent = function () {
             Scopri mondi futuristici, avventure e storie selezionate per te
           </p>
         </div>
+        {/* -------------------FINE TITOLO CON UI MODERNA ---------------------------*/}
         {Books.slice(0, 32).map((book) => {
           return (
             <Col
