@@ -3,6 +3,7 @@ import CustomNavbar from "./components/CustomNavbar";
 import MyFooter from "./components/MyFooter";
 import MainContent from "./components/MainContent";
 import Welcome from "./components/Welcome";
+import BookAEbook from "./components/BookAEbook";
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
         <CustomNavbar />
       </header>
       <main className="flex-grow-1">
+        <BookAEbook />
         <MainContent />
       </main>
       <footer>

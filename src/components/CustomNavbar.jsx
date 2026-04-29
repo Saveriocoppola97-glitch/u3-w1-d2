@@ -14,8 +14,8 @@ const CustomNavbar = () => {
         <Navbar.Brand href="#home">Epi-Books</Navbar.Brand>
         <Navbar.Toggle aria-controls="responsive-navbar-nav" />
         <Navbar.Collapse id="responsive-navbar-nav">
-          <Nav className="me-auto">
-            <Nav.Link href="#features">About</Nav.Link>
+          <Nav className="ms-auto">
+            <Nav.Link href="#features">Prenota EBook</Nav.Link>
             <Nav.Link href="#pricing">Browse</Nav.Link>
           </Nav>
           <Nav>
